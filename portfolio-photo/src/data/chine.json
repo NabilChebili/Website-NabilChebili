@@ -2,7 +2,7 @@
  "_lisezmoi": "Page /chine. base = dossier du stockage Azure (container photos, prefixe Chine/). Les fichiers sont listes ici (pas de listing au build) : <base><etape>/<id>.jpg et <base>recit/<id>.jpg. Genere depuis F:/Videos voyages/outils/site/preparer_chine.js. video.id = identifiant YouTube du film, null tant qu il n est pas publie (la section ne s affiche pas). couverture = la vignette de la carte Chine sur /photo (chemin sous base, sans .jpg).",
  "base": "https://stnchvlqvproduction.blob.core.windows.net/photos/Chine/",
  "video": {
-  "id": null,
+  "id": "o8xKOgBwWUo",
   "titre": "CHINA - 2026",
   "sortie": "2026-12-10T18:00:00+01:00"
  },
